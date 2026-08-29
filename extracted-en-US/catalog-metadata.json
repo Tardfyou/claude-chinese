@@ -1,0 +1,16 @@
+{
+  "claude_version": "1.40609.0",
+  "synced_at": "2026-08-29T15:49:28+08:00",
+  "catalogs": {
+    "desktop-shell": {
+      "source": 605,
+      "migrated": 605,
+      "missing": 0
+    },
+    "ion-dist": {
+      "source": 23738,
+      "migrated": 15904,
+      "missing": 7834
+    }
+  }
+}

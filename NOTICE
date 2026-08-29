@@ -1,0 +1,17 @@
+# Notices and attribution
+
+Project: `claude-chinese`
+
+Repository: https://github.com/Tardfyou/claude-chinese
+
+This project contains adapted source code and translation assets from the following works:
+
+- `Claude_zh-CN_LanguagePack` by LifeActor
+  https://github.com/LifeActor/Claude_zh-CN_LanguagePack
+- `Claude_zh-CN_LanguagePack` by Pheo Hu
+  https://github.com/pheohu-42/Claude_zh-CN_LanguagePack
+- The original Claude Desktop Chinese language pack by RICK
+
+The adapted work is distributed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. The macOS transactional installer, version-aware migration, entitlement filtering, signature checks, health check, tests, documentation, and current-version translations are later modifications for this repository.
+
+Claude and Claude Desktop are products of Anthropic. Anthropic does not sponsor, endorse, or maintain this project. No Claude application binary is included in this repository.
